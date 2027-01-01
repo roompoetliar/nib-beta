@@ -1,0 +1,25 @@
+# macOS metadata and local settings
+.DS_Store
+._*
+__MACOSX/
+.Spotlight-V100/
+.Trashes/
+.fseventsd/
+*.log
+.env
+.env.*
+# Release artifacts and build outputs
+*.app/
+*.aip/
+*.pkg
+*.dmg
+*.zip
+build/
+DerivedData/
+# Private native project files
+*.xcodeproj/
+*.xcworkspace/
+*.cpp
+*.h
+*.mm
+*.applescript
